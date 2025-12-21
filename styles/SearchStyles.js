@@ -18,12 +18,7 @@ export default StyleSheet.create({
     marginBottom: 20,
   },
 
-  searchBar: {
-    backgroundColor: '#1C1C3A',
-    borderRadius: 14,
-    padding: 14,
-    marginBottom: 30,
-  },
+
 
   searchPlaceholder: {
     color: '#999',
@@ -36,6 +31,20 @@ export default StyleSheet.create({
     marginBottom: 12,
     marginTop: 10,
   },
+
+ searchBar: {
+  backgroundColor: '#1C1C3A',
+  borderRadius: 14,
+  paddingHorizontal: 16,
+  paddingVertical: 12,
+  marginBottom: 20,
+},
+
+searchInput: {
+  color: '#fff',
+  fontSize: 16,
+},
+
 
   grid: {
     flexDirection: 'row',

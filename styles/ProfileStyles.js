@@ -7,6 +7,26 @@ export default StyleSheet.create({
     paddingHorizontal: 20,
   },
 
+  nameContainer: {
+  marginTop: 14,
+  paddingHorizontal: 22,
+  paddingVertical: 8,
+  borderRadius: 20,
+  borderWidth: 1.5,
+  borderColor: '#FFB800',
+  backgroundColor: 'rgba(255, 184, 0, 0.08)',
+  alignSelf: 'center',
+},
+
+nameText: {
+  fontSize: 18,
+  fontWeight: '600',
+  color: '#FFB800',
+  letterSpacing: 0.5,
+},
+
+
+  
   /* Header */
   searchBar: {
   backgroundColor: '#1C1C3A',
@@ -52,4 +72,32 @@ header: {
     fontSize: 14,
     fontWeight: '600',
   },
+
+
+profileHeader: {
+  alignItems: 'center',
+  marginBottom: 40,
+},
+
+
+avatar: {
+  width: 120,
+  height: 120,
+  borderRadius: 60,
+  borderWidth: 3,
+  borderColor: '#FFB800',
+  marginBottom: 8,
+},
+
+changeAvatar: {
+  marginTop: 6,
+  marginBottom: 12,
+  fontSize: 14,
+  color: '#FFB800',
+  textDecorationLine: 'underline',
+},
+
+
+
 });
+

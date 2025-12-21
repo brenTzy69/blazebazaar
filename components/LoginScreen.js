@@ -2,10 +2,24 @@ import React, { useState } from 'react';
 import { View, Text, TextInput, Image, TouchableOpacity, ScrollView } from 'react-native';
 import styles from '../styles/LoginStyles';
 import { Ionicons } from '@expo/vector-icons';
+import { signInWithEmailAndPassword } from 'firebase/auth';
+import { auth } from '../firebase/firebaseConfig';
+
 
 export default function LoginScreen({ navigation }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+
+const handleLogin = async () => {
+  try {
+    await signInWithEmailAndPassword(auth, email, password);
+    navigation.replace('Welcome');
+  } catch (error) {
+    alert('Invalid login credentials');
+  }
+};
+
+
 
   return (
     <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
@@ -61,12 +75,10 @@ export default function LoginScreen({ navigation }) {
         </View>
 
         
-        <TouchableOpacity
-  style={styles.loginButton}
-  onPress={() => navigation.replace('Welcome')}
->
+        <TouchableOpacity style={styles.loginButton} onPress={handleLogin}>
   <Text style={styles.loginButtonText}>LOGIN</Text>
 </TouchableOpacity>
+
 
 
         

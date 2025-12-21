@@ -18,16 +18,25 @@ export default StyleSheet.create({
     marginTop: 50,
     marginBottom: 20,
   },
+
   logoText: {
     width: 140,
     height: 40,
     resizeMode: 'contain',
   },
-  avatar: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    backgroundColor: '#444',
+
+  avatarWrapper: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    overflow: 'hidden',
+    borderWidth: 2,
+    borderColor: '#FFB800',
+  },
+
+  avatarImage: {
+    width: '100%',
+    height: '100%',
   },
 
   /* Search */
@@ -37,6 +46,7 @@ export default StyleSheet.create({
     padding: 14,
     marginBottom: 20,
   },
+
   searchPlaceholder: {
     color: '#999',
   },
@@ -45,6 +55,7 @@ export default StyleSheet.create({
   categoryRow: {
     marginBottom: 20,
   },
+
   category: {
     paddingVertical: 8,
     paddingHorizontal: 18,
@@ -54,6 +65,7 @@ export default StyleSheet.create({
     marginRight: 10,
     fontSize: 13,
   },
+
   activeCategory: {
     backgroundColor: '#2F80ED',
   },
@@ -71,48 +83,5 @@ export default StyleSheet.create({
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'space-between',
-  },
-
-  /* Card */
-  card: {
-    backgroundColor: '#FFFFFF',
-    width: CARD_WIDTH,
-    borderRadius: 16,
-    padding: 12,
-    marginBottom: 20,
-  },
-  priceTag: {
-    position: 'absolute',
-    top: 10,
-    right: 10,
-    backgroundColor: '#FFE8D6',
-    borderRadius: 12,
-    paddingHorizontal: 8,
-    paddingVertical: 4,
-    zIndex: 1,
-  },
-  priceText: {
-    fontSize: 12,
-    fontWeight: '600',
-  },
-  productImage: {
-    width: '100%',
-    height: 90,
-    resizeMode: 'contain',
-    marginBottom: 10,
-  },
-  productName: {
-    fontWeight: '700',
-    fontSize: 14,
-    color: '#E53935',
-  },
-  productSeller: {
-    fontSize: 12,
-    color: '#888',
-  },
-  rating: {
-    fontSize: 12,
-    marginTop: 4,
-    color: '#000',
   },
 });

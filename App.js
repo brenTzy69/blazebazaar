@@ -11,8 +11,9 @@ import WelcomeScreen from './components/WelcomeScreen';
 import ProfileScreen from './components/ProfileScreen';
 import SearchScreen from './components/SearchScreen';
 import ProductScreen from './components/ProductScreen';
-
-
+import SellScreen from './components/SellScreen';
+import ListingScreen from './components/ListingScreen';
+import MessageScreen from './components/MessageScreen';
 const Stack = createNativeStackNavigator();
 
 export default function App() {
@@ -28,6 +29,12 @@ export default function App() {
           <Stack.Screen name="Search" component={SearchScreen} />
           <Stack.Screen name="Profile" component={ProfileScreen} />
           <Stack.Screen name="Product" component={ProductScreen} />
+          <Stack.Screen name="Sell" component={SellScreen} />
+          <Stack.Screen name="Listing" component={ListingScreen} />
+          <Stack.Screen name="Message" component={MessageScreen} />
+
+
+
 
 
 
